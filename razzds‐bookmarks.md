@@ -1,6 +1,8 @@
-[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)  
 Linux is evolution, not intelligent design!  
 — Linus Torvalds, 2005  
+  
+**[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)**  
+[Arch Linux](https://archlinux.org/)  [Welcome – Gentoo Linux](https://www.gentoo.org/)  
   
 **[FreeType Documentation](https://freetype.org/freetype2/docs/documentation.html)**  
 [FreeType Hinting](https://freetype.org/freetype2/docs/hinting/hinting.html) [On slight hinting, proper text rendering, stem darkening and LCD filters](https://freetype.org/freetype2/docs/hinting/text-rendering-general.html) [FreeType Downloads](https://freetype.org/download.html)  
