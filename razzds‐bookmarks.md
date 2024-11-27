@@ -1,3 +1,4 @@
+[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)  
 Linux is evolution, not intelligent design!  
 — Linus Torvalds, 2005  
   
