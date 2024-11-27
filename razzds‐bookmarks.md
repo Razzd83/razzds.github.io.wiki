@@ -1,4 +1,4 @@
-Pro Linux configuration bookmarks
+Pro Linux configuration
 ***
 
 **[FreeType Documentation](https://freetype.org/freetype2/docs/documentation.html)**  
