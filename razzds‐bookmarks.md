@@ -1,4 +1,4 @@
-Pro Linux configuration wiki page
+Pro Linux configuration wiki
 
 ***
 
