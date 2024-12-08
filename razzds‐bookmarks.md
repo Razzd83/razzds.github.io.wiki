@@ -1,5 +1,4 @@
-Linux [..] **!!** 
-— Linus Torvalds
+**Linux  **!!****  — Linus Torvalds  
   
 **[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)**  
 [Arch Linux](https://archlinux.org/)  [Welcome – Gentoo Linux](https://www.gentoo.org/)  
