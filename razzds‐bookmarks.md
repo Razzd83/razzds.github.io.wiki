@@ -1,5 +1,5 @@
-Linux is evolution, not intelligent design!  
-— Linus Torvalds, 2005  
+Linux [..] **!!** 
+— Linus Torvalds
   
 **[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)**  
 [Arch Linux](https://archlinux.org/)  [Welcome – Gentoo Linux](https://www.gentoo.org/)  
@@ -15,4 +15,6 @@ Linux is evolution, not intelligent design!
 **[GCC optimization - Gentoo Wiki](https://wiki.gentoo.org/wiki/GCC_optimization)**  [crossdev - Gentoo Wiki](https://wiki.gentoo.org/wiki/Crossdev)  [Distcc - Gentoo Wiki](https://wiki.gentoo.org/wiki/Distcc)  [Cross build environment - Gentoo Wiki](https://wiki.gentoo.org/wiki/Cross_build_environment)  
 [AArch64 Options (Using the GNU Compiler Collection (GCC))](https://gcc.gnu.org/onlinedocs/gcc/AArch64-Options.html)  
 [Compiler flags across architectures: -march, -mtune, and -mcpu - Tools, Software and IDEs blog - Arm Community blogs - Arm Community](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/compiler-flags-across-architectures-march-mtune-and-mcpu)  
-[Arch Linux ARM](https://archlinuxarm.org/)
+[Arch Linux ARM](https://archlinuxarm.org/)  
+  
+**[Differential signalling - Wikipedia](https://en.wikipedia.org/wiki/Differential_signalling)**  [Transmission line - Wikipedia](https://en.wikipedia.org/wiki/Transmission_line)  [Alternating current - Wikipedia](https://en.wikipedia.org/wiki/Alternating_current)
