@@ -1,9 +1,7 @@
-**Linux  **!!****  — Linus Torvalds  
+**(** .. ! **)**  — Linus Torvalds  
   
 **[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)**  
 [Arch Linux](https://archlinux.org/)  [Welcome – Gentoo Linux](https://www.gentoo.org/)  
-  
-[Home · sakaki-/gentoo-on-rpi-64bit Wiki](https://github.com/sakaki-/gentoo-on-rpi-64bit/wiki)  [sakaki-/gentoo-on-rpi-64bit: Bootable 64-bit Gentoo image for the Raspberry Pi4B, 3B & 3B+, with Linux 5.4, OpenRC, Xfce4, VC4/V3D, camera and h/w codec support, weekly-autobuild binhost](https://github.com/sakaki-/gentoo-on-rpi-64bit)  
   
 **[FreeType Documentation](https://freetype.org/freetype2/docs/documentation.html)**  
 [FreeType Hinting](https://freetype.org/freetype2/docs/hinting/hinting.html) [On slight hinting, proper text rendering, stem darkening and LCD filters](https://freetype.org/freetype2/docs/hinting/text-rendering-general.html) [FreeType Downloads](https://freetype.org/download.html)  
@@ -18,4 +16,8 @@
 [Compiler flags across architectures: -march, -mtune, and -mcpu - Tools, Software and IDEs blog - Arm Community blogs - Arm Community](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/compiler-flags-across-architectures-march-mtune-and-mcpu)  
 [Arch Linux ARM](https://archlinuxarm.org/)  
   
-**[Differential signalling - Wikipedia](https://en.wikipedia.org/wiki/Differential_signalling)**  [Transmission line - Wikipedia](https://en.wikipedia.org/wiki/Transmission_line)  [Alternating current - Wikipedia](https://en.wikipedia.org/wiki/Alternating_current)
+**[Differential signalling - Wikipedia](https://en.wikipedia.org/wiki/Differential_signalling)**  [Transmission line - Wikipedia](https://en.wikipedia.org/wiki/Transmission_line)  [Alternating current - Wikipedia](https://en.wikipedia.org/wiki/Alternating_current)  
+  
+[Home · sakaki-/gentoo-on-rpi-64bit Wiki](https://github.com/sakaki-/gentoo-on-rpi-64bit/wiki)  [sakaki-/gentoo-on-rpi-64bit: Bootable 64-bit Gentoo image for the Raspberry Pi4B, 3B & 3B+, with Linux 5.4, OpenRC, Xfce4, VC4/V3D, camera and h/w codec support, weekly-autobuild binhost](https://github.com/sakaki-/gentoo-on-rpi-64bit)  [64-bit Gentoo Running on RPi4! (First Boot / Proof of Concept) - Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?p=1491136)  
+[RPi-Distro](https://github.com/RPi-Distro)  [BCM2711 ARM Peripherals - bcm2711-peripherals.pdf](https://datasheets.raspberrypi.com/bcm2711/bcm2711-peripherals.pdf)  
+[Raspberry Pi Install Guide - Gentoo Wiki](https://wiki.gentoo.org/wiki/Raspberry_Pi_Install_Guide)  [Raspberry Pi Install Guide/Raspberry Pi GPIO - Gentoo Wiki](https://wiki.gentoo.org/wiki/Raspberry_Pi_Install_Guide/Raspberry_Pi_GPIO)  [Raspberry Pi Serial Ports - Gentoo Wiki](https://wiki.gentoo.org/wiki/Raspberry_Pi_Serial_Ports)  [Moving Linux Kernel to 5.4 - Raspberry Pi Forums (New Alt Audio Mode)](https://forums.raspberrypi.com/viewtopic.php?f=29&t=269769&p=1636828#p1636828)
