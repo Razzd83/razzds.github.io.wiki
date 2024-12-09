@@ -3,6 +3,8 @@
 **[Linux kernel - Wikipedia](https://en.wikipedia.org/wiki/Linux_kernel)**  
 [Arch Linux](https://archlinux.org/)  [Welcome – Gentoo Linux](https://www.gentoo.org/)  
   
+[Home · sakaki-/gentoo-on-rpi-64bit Wiki](https://github.com/sakaki-/gentoo-on-rpi-64bit/wiki)  [sakaki-/gentoo-on-rpi-64bit: Bootable 64-bit Gentoo image for the Raspberry Pi4B, 3B & 3B+, with Linux 5.4, OpenRC, Xfce4, VC4/V3D, camera and h/w codec support, weekly-autobuild binhost](https://github.com/sakaki-/gentoo-on-rpi-64bit)  
+  
 **[FreeType Documentation](https://freetype.org/freetype2/docs/documentation.html)**  
 [FreeType Hinting](https://freetype.org/freetype2/docs/hinting/hinting.html) [On slight hinting, proper text rendering, stem darkening and LCD filters](https://freetype.org/freetype2/docs/hinting/text-rendering-general.html) [FreeType Downloads](https://freetype.org/download.html)  
 [Font configuration - ArchWiki](https://wiki.archlinux.org/title/Font_configuration)  
