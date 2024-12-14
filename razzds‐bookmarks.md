@@ -10,7 +10,9 @@
 **[arkq/bluez-alsa: Bluetooth Audio ALSA Backend](https://github.com/arkq/bluez-alsa)**  
 [Home · arkq/bluez-alsa Wiki](https://github.com/arkq/bluez-alsa/wiki) [BlueZ](https://www.bluez.org/) [Bluetooth - ArchWiki](https://wiki.archlinux.org/title/Bluetooth#Audio) [Bluetooth headset - ArchWiki](https://wiki.archlinux.org/title/Bluetooth_headset)  
 [Advanced Linux Sound Architecture - ArchWiki](https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture) [PulseAudio - ArchWiki](https://wiki.archlinux.org/title/PulseAudio) [PipeWire - ArchWiki](https://wiki.archlinux.org/title/PipeWire)  
-
+  
+[15.0](https://www.freedesktop.org/wiki/Software/PulseAudio/Notes/15.0/#supportforldacandaptxbluetoothcodecsplussbcxqsbcwithhigher-qualityparameters15.0)  [Add support for bluetooth A2DP codecs and codec switching (!440) · Merge requests · PulseAudio / pulseaudio · GitLab](https://gitlab.freedesktop.org/pulseaudio/pulseaudio/-/merge_requests/440)  [EHfive/pulseaudio-modules-bt: [Deprecated, see https://github.com/EHfive/pulseaudio-modules-bt/issues/154] Adds Sony LDAC, aptX, aptX HD, AAC codecs (A2DP Audio) support to PulseAudio on Linux](https://github.com/EHfive/pulseaudio-modules-bt)  [pastleo/fix-bt-a2dp: Workaround fixing no A2DP when BT headphone reconnects automatically (after being paired)](https://github.com/pastleo/fix-bt-a2dp#usage)  [Bluetooth](https://freedesktop.org/wiki/Software/PulseAudio/Documentation/User/Bluetooth/#index1h2)
+  
 **[GCC optimization - Gentoo Wiki](https://wiki.gentoo.org/wiki/GCC_optimization)**  [crossdev - Gentoo Wiki](https://wiki.gentoo.org/wiki/Crossdev)  [Distcc - Gentoo Wiki](https://wiki.gentoo.org/wiki/Distcc)  [Cross build environment - Gentoo Wiki](https://wiki.gentoo.org/wiki/Cross_build_environment)  
 [AArch64 Options (Using the GNU Compiler Collection (GCC))](https://gcc.gnu.org/onlinedocs/gcc/AArch64-Options.html)  
 [Compiler flags across architectures: -march, -mtune, and -mcpu - Tools, Software and IDEs blog - Arm Community blogs - Arm Community](https://community.arm.com/arm-community-blogs/b/tools-software-ides-blog/posts/compiler-flags-across-architectures-march-mtune-and-mcpu)  
